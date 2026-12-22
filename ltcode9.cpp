@@ -15,9 +15,9 @@ class solution{
         }
         return (rev == x) ? true : false;
     }
-
 };
-    
 
-    return 0;
+
+return 0;
+
 }
